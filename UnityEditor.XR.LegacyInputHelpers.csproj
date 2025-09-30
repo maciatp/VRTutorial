@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{7FE1D43C-FA91-1AD7-0D5D-1F2A9253A538}</ProjectGuid>
+    <ProjectGuid>{3F482CF1-173A-0523-7861-BC98E95197DF}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>UnityEditor.XR.LegacyInputHelpers</AssemblyName>
@@ -1002,23 +1002,23 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="UnityEngine.XR.LegacyInputHelpers.csproj">
-      <Project>{A90F1409-D2B5-7832-5F05-FAF07925842F}</Project>
+      <Project>{135FA8F0-2A60-34DC-C969-E2361E662C5D}</Project>
       <Name>UnityEngine.XR.LegacyInputHelpers</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.SpatialTracking.csproj">
-      <Project>{26A3C3C3-16CC-A453-DBE2-C8A7BE6976A1}</Project>
+      <Project>{CA6E65AC-78DA-2A13-EF94-1BCFB8FDA30D}</Project>
       <Name>UnityEngine.SpatialTracking</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.InputSystem.csproj">
-      <Project>{3839749D-9A5E-100E-1EAB-40DABFCC54F9}</Project>
+      <Project>{5ADE18D4-893A-105B-9817-E58E355527A1}</Project>
       <Name>Unity.InputSystem</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.TestRunner.csproj">
-      <Project>{6D74AF24-BB9E-8AA8-C983-484E5871309D}</Project>
+      <Project>{80F3B742-1E6D-9CFF-B045-500195971F64}</Project>
       <Name>UnityEditor.TestRunner</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
-      <Project>{AA88CDEA-49C7-FB84-B6E8-9251BE117823}</Project>
+      <Project>{6307B713-59F5-80BB-91FF-E9021959A421}</Project>
       <Name>UnityEngine.TestRunner</Name>
     </ProjectReference>
   </ItemGroup>

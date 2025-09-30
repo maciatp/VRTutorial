@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{8ED0E238-FED9-987E-ED8A-C01E05D7632A}</ProjectGuid>
+    <ProjectGuid>{F493E813-FC0B-D83F-27B4-AEF20964D017}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.Burst.CodeGen</AssemblyName>
@@ -983,7 +983,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.Burst.csproj">
-      <Project>{28793569-6C5F-3EE4-8950-F5A691E3DB09}</Project>
+      <Project>{8E5F4655-9562-2F55-0AB0-EBBCA56F9C0C}</Project>
       <Name>Unity.Burst</Name>
     </ProjectReference>
   </ItemGroup>

@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{0B5F8B30-8AAC-50D0-566D-BB346EFEEF35}</ProjectGuid>
+    <ProjectGuid>{CD98E676-1392-BCDD-E626-162BE29135AE}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.AI.Navigation.Updater</AssemblyName>
@@ -997,23 +997,23 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.AI.Navigation.csproj">
-      <Project>{D535B79D-A83F-0C3E-5600-26B637FAC26A}</Project>
+      <Project>{3BA41074-87F5-4C8F-C9FE-5A64BB09D8DB}</Project>
       <Name>Unity.AI.Navigation</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.AI.Navigation.Editor.csproj">
-      <Project>{5D9BEDEC-E82B-4458-881A-A5594FCA77F2}</Project>
+      <Project>{A15719B2-1C4C-079B-9CCC-0185538E0133}</Project>
       <Name>Unity.AI.Navigation.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.AI.Navigation.Editor.ConversionSystem.csproj">
-      <Project>{D9774C5B-9517-4BE8-F6C8-4243C7742DCA}</Project>
+      <Project>{281D452C-5BF6-82C6-EE4F-7D470A05C11C}</Project>
       <Name>Unity.AI.Navigation.Editor.ConversionSystem</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.TestRunner.csproj">
-      <Project>{6D74AF24-BB9E-8AA8-C983-484E5871309D}</Project>
+      <Project>{80F3B742-1E6D-9CFF-B045-500195971F64}</Project>
       <Name>UnityEditor.TestRunner</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
-      <Project>{AA88CDEA-49C7-FB84-B6E8-9251BE117823}</Project>
+      <Project>{6307B713-59F5-80BB-91FF-E9021959A421}</Project>
       <Name>UnityEngine.TestRunner</Name>
     </ProjectReference>
   </ItemGroup>

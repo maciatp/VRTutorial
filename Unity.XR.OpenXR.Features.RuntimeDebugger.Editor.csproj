@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{03B1B5AC-4E66-2737-59C9-B89F9963C5B0}</ProjectGuid>
+    <ProjectGuid>{B6A59D1B-B004-B965-1BF1-2F0DC558C1B6}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.XR.OpenXR.Features.RuntimeDebugger.Editor</AssemblyName>
@@ -994,23 +994,23 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.XR.OpenXR.Features.RuntimeDebugger.csproj">
-      <Project>{EBE05EA7-1675-2323-A076-8E4D91507EB5}</Project>
+      <Project>{F82288DE-FF60-771E-2F2B-5C3D52479B1C}</Project>
       <Name>Unity.XR.OpenXR.Features.RuntimeDebugger</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.OpenXR.csproj">
-      <Project>{34BD22EE-08C5-E711-088F-CB7C8D351F29}</Project>
+      <Project>{91BCF800-E232-1020-14BD-0211DF534B03}</Project>
       <Name>Unity.XR.OpenXR</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.OpenXR.Editor.csproj">
-      <Project>{AD5705C4-35A2-0C97-248B-5AE25B22FEA1}</Project>
+      <Project>{6B8221F4-DA3C-0659-5505-62F4B664FFB1}</Project>
       <Name>Unity.XR.OpenXR.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.TestRunner.csproj">
-      <Project>{6D74AF24-BB9E-8AA8-C983-484E5871309D}</Project>
+      <Project>{80F3B742-1E6D-9CFF-B045-500195971F64}</Project>
       <Name>UnityEditor.TestRunner</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
-      <Project>{AA88CDEA-49C7-FB84-B6E8-9251BE117823}</Project>
+      <Project>{6307B713-59F5-80BB-91FF-E9021959A421}</Project>
       <Name>UnityEngine.TestRunner</Name>
     </ProjectReference>
   </ItemGroup>

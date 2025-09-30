@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{64C374DD-08E4-09B1-D38D-2833B0778A40}</ProjectGuid>
+    <ProjectGuid>{19CBC0D0-BF85-4C80-4F0A-C9B590D1B978}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>UnityEditor.SpatialTracking</AssemblyName>
@@ -993,15 +993,15 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="UnityEngine.SpatialTracking.csproj">
-      <Project>{26A3C3C3-16CC-A453-DBE2-C8A7BE6976A1}</Project>
+      <Project>{CA6E65AC-78DA-2A13-EF94-1BCFB8FDA30D}</Project>
       <Name>UnityEngine.SpatialTracking</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.TestRunner.csproj">
-      <Project>{6D74AF24-BB9E-8AA8-C983-484E5871309D}</Project>
+      <Project>{80F3B742-1E6D-9CFF-B045-500195971F64}</Project>
       <Name>UnityEditor.TestRunner</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
-      <Project>{AA88CDEA-49C7-FB84-B6E8-9251BE117823}</Project>
+      <Project>{6307B713-59F5-80BB-91FF-E9021959A421}</Project>
       <Name>UnityEngine.TestRunner</Name>
     </ProjectReference>
   </ItemGroup>

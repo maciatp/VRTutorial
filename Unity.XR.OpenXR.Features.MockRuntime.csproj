@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{6DE33D01-6B2A-891B-AB9A-909A4E3809CB}</ProjectGuid>
+    <ProjectGuid>{B4BBDE24-A8C4-566A-8EA2-C0109832D0C6}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.XR.OpenXR.Features.MockRuntime</AssemblyName>
@@ -945,15 +945,15 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.XR.OpenXR.csproj">
-      <Project>{34BD22EE-08C5-E711-088F-CB7C8D351F29}</Project>
+      <Project>{91BCF800-E232-1020-14BD-0211DF534B03}</Project>
       <Name>Unity.XR.OpenXR</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.OpenXR.Editor.csproj">
-      <Project>{AD5705C4-35A2-0C97-248B-5AE25B22FEA1}</Project>
+      <Project>{6B8221F4-DA3C-0659-5505-62F4B664FFB1}</Project>
       <Name>Unity.XR.OpenXR.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.InputSystem.csproj">
-      <Project>{3839749D-9A5E-100E-1EAB-40DABFCC54F9}</Project>
+      <Project>{5ADE18D4-893A-105B-9817-E58E355527A1}</Project>
       <Name>Unity.InputSystem</Name>
     </ProjectReference>
   </ItemGroup>

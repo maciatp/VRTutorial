@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{26A3C3C3-16CC-A453-DBE2-C8A7BE6976A1}</ProjectGuid>
+    <ProjectGuid>{CA6E65AC-78DA-2A13-EF94-1BCFB8FDA30D}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>UnityEngine.SpatialTracking</AssemblyName>

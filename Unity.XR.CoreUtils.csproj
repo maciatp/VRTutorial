@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{F8F4FE93-93A2-9CDC-4397-3CE74C2A92AC}</ProjectGuid>
+    <ProjectGuid>{CEA968D7-CD4C-528E-C3CC-81FF6B12BFB8}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.XR.CoreUtils</AssemblyName>
@@ -1050,11 +1050,11 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.InputSystem.csproj">
-      <Project>{3839749D-9A5E-100E-1EAB-40DABFCC54F9}</Project>
+      <Project>{5ADE18D4-893A-105B-9817-E58E355527A1}</Project>
       <Name>Unity.InputSystem</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.SpatialTracking.csproj">
-      <Project>{26A3C3C3-16CC-A453-DBE2-C8A7BE6976A1}</Project>
+      <Project>{CA6E65AC-78DA-2A13-EF94-1BCFB8FDA30D}</Project>
       <Name>UnityEngine.SpatialTracking</Name>
     </ProjectReference>
   </ItemGroup>

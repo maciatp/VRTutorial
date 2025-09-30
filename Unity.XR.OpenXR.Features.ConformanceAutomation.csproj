@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{1F8AA7EC-D9BB-A12B-61B6-7524A2F8B6F3}</ProjectGuid>
+    <ProjectGuid>{5BEABAC1-527B-44CF-C31E-431D0E706EEF}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.XR.OpenXR.Features.ConformanceAutomation</AssemblyName>
@@ -977,7 +977,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.XR.OpenXR.csproj">
-      <Project>{34BD22EE-08C5-E711-088F-CB7C8D351F29}</Project>
+      <Project>{91BCF800-E232-1020-14BD-0211DF534B03}</Project>
       <Name>Unity.XR.OpenXR</Name>
     </ProjectReference>
   </ItemGroup>

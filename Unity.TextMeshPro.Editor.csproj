@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{89129AA5-5427-8675-53AA-796D48768BD9}</ProjectGuid>
+    <ProjectGuid>{08B8C5B9-2799-1210-FCF9-D9F0E65DCEBB}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.TextMeshPro.Editor</AssemblyName>
@@ -1040,15 +1040,15 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.TextMeshPro.csproj">
-      <Project>{1CE78789-2A5E-2B5A-3746-26449000E180}</Project>
+      <Project>{87F0462D-8406-C05E-253A-BB3F90C4A16E}</Project>
       <Name>Unity.TextMeshPro</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.TestRunner.csproj">
-      <Project>{6D74AF24-BB9E-8AA8-C983-484E5871309D}</Project>
+      <Project>{80F3B742-1E6D-9CFF-B045-500195971F64}</Project>
       <Name>UnityEditor.TestRunner</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
-      <Project>{AA88CDEA-49C7-FB84-B6E8-9251BE117823}</Project>
+      <Project>{6307B713-59F5-80BB-91FF-E9021959A421}</Project>
       <Name>UnityEngine.TestRunner</Name>
     </ProjectReference>
   </ItemGroup>

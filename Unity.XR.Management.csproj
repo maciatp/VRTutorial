@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{C07B2C46-3B36-CD18-6985-6FBE55DC28E4}</ProjectGuid>
+    <ProjectGuid>{E3FE0002-64DE-8680-911C-032EBE5FE87E}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.XR.Management</AssemblyName>
@@ -60,16 +60,16 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\2022.3.50f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Library\PackageCache\com.unity.xr.management@4.4.1\Runtime\XRManagerSettings.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.management@4.4.1\Runtime\XRLoader.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.management@4.4.1\Runtime\IXRLoaderPreInit.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.management@4.4.1\Runtime\XRConfigurationData.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.management@4.4.1\Runtime\XRGeneralSettings.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.management@4.4.1\Runtime\XRLoaderHelper.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.management@4.4.1\Runtime\XRManagementAnalytics.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.management@4.5.2\Runtime\XRManagerSettings.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.management@4.5.2\Runtime\XRLoader.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.management@4.5.2\Runtime\IXRLoaderPreInit.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.management@4.5.2\Runtime\XRConfigurationData.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.management@4.5.2\Runtime\XRGeneralSettings.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.management@4.5.2\Runtime\XRLoaderHelper.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.management@4.5.2\Runtime\XRManagementAnalytics.cs" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Library\PackageCache\com.unity.xr.management@4.4.1\Runtime\Unity.XR.Management.asmdef" />
+    <None Include="Library\PackageCache\com.unity.xr.management@4.5.2\Runtime\Unity.XR.Management.asmdef" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

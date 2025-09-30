@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{D27C5FC3-271E-ED36-85D8-A2AC3B03FCE3}</ProjectGuid>
+    <ProjectGuid>{84AE83AF-AC3F-8452-75C0-BF60FEEFD050}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.XR.Interaction.Toolkit.Samples.StarterAssets</AssemblyName>
@@ -980,19 +980,19 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.InputSystem.csproj">
-      <Project>{3839749D-9A5E-100E-1EAB-40DABFCC54F9}</Project>
+      <Project>{5ADE18D4-893A-105B-9817-E58E355527A1}</Project>
       <Name>Unity.InputSystem</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.Mathematics.csproj">
-      <Project>{7B360555-0C5F-41D6-452C-1CBF179E93B7}</Project>
+      <Project>{5343FDD7-66DF-B63A-65A2-A301907E4D25}</Project>
       <Name>Unity.Mathematics</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.CoreUtils.csproj">
-      <Project>{F8F4FE93-93A2-9CDC-4397-3CE74C2A92AC}</Project>
+      <Project>{CEA968D7-CD4C-528E-C3CC-81FF6B12BFB8}</Project>
       <Name>Unity.XR.CoreUtils</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Interaction.Toolkit.csproj">
-      <Project>{BBFF6795-0B5C-2A10-0F33-A718C83D5AE4}</Project>
+      <Project>{3F29A1F4-7111-CF49-D2CF-21168A68C32E}</Project>
       <Name>Unity.XR.Interaction.Toolkit</Name>
     </ProjectReference>
   </ItemGroup>

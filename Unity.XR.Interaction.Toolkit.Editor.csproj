@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace>UnityEditor.XR.Interaction.Toolkit</RootNamespace>
-    <ProjectGuid>{425FBC43-DE8A-BEF2-90BC-FA4A1F353B90}</ProjectGuid>
+    <ProjectGuid>{05A66A32-080E-7EAF-DB42-D9C658F40619}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.XR.Interaction.Toolkit.Editor</AssemblyName>
@@ -60,91 +60,92 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\2022.3.50f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Locomotion\SnapTurn\DeviceBasedSnapTurnProviderEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactors\XRSocketInteractorEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Locomotion\Teleportation\TeleportationAnchorEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactors\XRRayInteractorEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Utilities\XRInteractionEditorUtility.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Debugger\XRInputDevicesTreeView.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\SettingsProvider\XRInteractionEditorSettingsEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Controllers\XRBaseControllerEditor.deprecated.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Datums\Vector4AffordanceThemeDatumPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Locomotion\Teleportation\TeleportationAreaEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\AssemblyInfo.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Transformers\ARTransformerEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Filtering\Target\XRMissingEvaluatorTypeList.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\XRMainCameraFactory.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Datums\FloatAffordanceThemeDatumPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Debugger\XRInteractionDebuggerWindow.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactors\XRDirectInteractorEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Utilities\ReadOnlyReorderableList.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Debugger\XRInteractablesTreeView.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Datums\FollowPresetDatumPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Filtering\Target\XRTargetEvaluatorList.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactors\XRGazeInteractorEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Datums\AudioAffordanceThemeDatumPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Utilities\XRTargetEvaluatorEditorUtility.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Locomotion\Climb\ClimbInteractableEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Locomotion\Teleportation\TeleportVolumeDestinationSettingsDatumPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Controllers\XRControllerRecordingEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactors\XRBaseControllerInteractorEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\AR\Interactables\ARBaseGestureInteractableEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactables\XRInteractableSnapVolumeEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Datums\Vector3AffordanceThemeDatumPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactors\XRBaseInteractorEditor.deprecated.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Filtering\Target\XRTargetFilterEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Locomotion\Teleportation\TeleportVolumeDestinationSettingsPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Locomotion\TunnelingVignetteControllerEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Locomotion\Climb\ClimbSettingsPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\AR\Interactables\ARSelectionInteractableEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactors\Visual\XRInteractorReticleVisualEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactables\XRGrabInteractableEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Controllers\ActionBasedControllerEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\AR\Interactables\ARTranslationInteractableEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Utilities\PositionHandleUtility.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Controllers\XRControllerRecorderEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Inputs\Simulation\XRDeviceSimulatorEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Debugger\XRTargetFiltersTreeView.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\XR\XRRigEditor.deprecated.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactors\XRBaseInteractorEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Controllers\XRControllerEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\AR\Interactables\ARAnnotationInteractableEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\SettingsProvider\XRInteractionEditorSettings.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\XRInteractionManagerEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Locomotion\Teleportation\BaseTeleportationInteractableEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Debugger\XRTargetEvaluatorsScoreTreeView.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactables\XRBaseInteractableEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Filtering\Poke\PokeThresholdDatumPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\SettingsProvider\XRInteractionToolkitSettingsProvider.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Locomotion\Teleportation\GazeTeleportationAnchorFilterEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Utilities\PackageManagerEditorHelper.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Layers\InteractionLayerSettingsEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Inputs\Interactions\SectorInteractionEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Transformers\XRDualGrabFreeTransformerEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Datums\ColorAffordanceThemeDatumPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactables\XRBaseInteractableEditor.deprecated.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\BaseInteractionEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Layers\InteractionLayerUpdater.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Utilities\RequireInterfaceDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\AR\Interactables\ARScaleInteractableEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Locomotion\Climb\ClimbSettingsDatumPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Filtering\Target\XRTargetEvaluatorEnabledDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactors\XRInteractionGroupEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Layers\InteractionLayerMaskDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Controllers\XRBaseControllerEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\CreateUtils.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Debugger\XRInteractorsTreeView.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\EventMigrationUtility.deprecated.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\AR\Interactors\ARGestureInteractorEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Interaction\Interactors\Visual\XRInteractorLineVisualEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Datums\Vector2AffordanceThemeDatumPropertyDrawer.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Inputs\Simulation\XRDeviceSimulatorSettingsEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\AR\Interactables\ARRotationInteractableEditor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Utilities\XRInteractionEditorGUI.cs" />
-    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\AR\Interactables\ARPlacementInteractableEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Locomotion\SnapTurn\DeviceBasedSnapTurnProviderEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactors\XRSocketInteractorEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Locomotion\Teleportation\TeleportationAnchorEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactors\XRRayInteractorEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Utilities\XRInteractionEditorUtility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Debugger\XRInputDevicesTreeView.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\SettingsProvider\XRInteractionEditorSettingsEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Controllers\XRBaseControllerEditor.deprecated.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Datums\Vector4AffordanceThemeDatumPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Locomotion\Teleportation\TeleportationAreaEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactors\XRRayInteractorEditor.deprecated.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\AssemblyInfo.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Transformers\ARTransformerEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Filtering\Target\XRMissingEvaluatorTypeList.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\XRMainCameraFactory.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Datums\FloatAffordanceThemeDatumPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Debugger\XRInteractionDebuggerWindow.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactors\XRDirectInteractorEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Utilities\ReadOnlyReorderableList.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Debugger\XRInteractablesTreeView.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Datums\FollowPresetDatumPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Filtering\Target\XRTargetEvaluatorList.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactors\XRGazeInteractorEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Datums\AudioAffordanceThemeDatumPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Utilities\XRTargetEvaluatorEditorUtility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Locomotion\Climb\ClimbInteractableEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Locomotion\Teleportation\TeleportVolumeDestinationSettingsDatumPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Controllers\XRControllerRecordingEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactors\XRBaseControllerInteractorEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\AR\Interactables\ARBaseGestureInteractableEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactables\XRInteractableSnapVolumeEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Datums\Vector3AffordanceThemeDatumPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactors\XRBaseInteractorEditor.deprecated.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Filtering\Target\XRTargetFilterEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Locomotion\Teleportation\TeleportVolumeDestinationSettingsPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Locomotion\TunnelingVignetteControllerEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Locomotion\Climb\ClimbSettingsPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\AR\Interactables\ARSelectionInteractableEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactors\Visual\XRInteractorReticleVisualEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactables\XRGrabInteractableEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Controllers\ActionBasedControllerEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\AR\Interactables\ARTranslationInteractableEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Utilities\PositionHandleUtility.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Controllers\XRControllerRecorderEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Inputs\Simulation\XRDeviceSimulatorEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Debugger\XRTargetFiltersTreeView.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\XR\XRRigEditor.deprecated.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactors\XRBaseInteractorEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Controllers\XRControllerEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\AR\Interactables\ARAnnotationInteractableEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\SettingsProvider\XRInteractionEditorSettings.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\XRInteractionManagerEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Locomotion\Teleportation\BaseTeleportationInteractableEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Debugger\XRTargetEvaluatorsScoreTreeView.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactables\XRBaseInteractableEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Filtering\Poke\PokeThresholdDatumPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\SettingsProvider\XRInteractionToolkitSettingsProvider.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Locomotion\Teleportation\GazeTeleportationAnchorFilterEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Utilities\PackageManagerEditorHelper.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Layers\InteractionLayerSettingsEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Inputs\Interactions\SectorInteractionEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Transformers\XRDualGrabFreeTransformerEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Datums\ColorAffordanceThemeDatumPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactables\XRBaseInteractableEditor.deprecated.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\BaseInteractionEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Layers\InteractionLayerUpdater.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Utilities\RequireInterfaceDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\AR\Interactables\ARScaleInteractableEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Locomotion\Climb\ClimbSettingsDatumPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Filtering\Target\XRTargetEvaluatorEnabledDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactors\XRInteractionGroupEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Layers\InteractionLayerMaskDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Controllers\XRBaseControllerEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\CreateUtils.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Debugger\XRInteractorsTreeView.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\EventMigrationUtility.deprecated.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\AR\Interactors\ARGestureInteractorEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Interaction\Interactors\Visual\XRInteractorLineVisualEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Datums\Vector2AffordanceThemeDatumPropertyDrawer.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Inputs\Simulation\XRDeviceSimulatorSettingsEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\AR\Interactables\ARRotationInteractableEditor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Utilities\XRInteractionEditorGUI.cs" />
+    <Compile Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\AR\Interactables\ARPlacementInteractableEditor.cs" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.3\Editor\Unity.XR.Interaction.Toolkit.Editor.asmdef" />
+    <None Include="Library\PackageCache\com.unity.xr.interaction.toolkit@2.6.5\Editor\Unity.XR.Interaction.Toolkit.Editor.asmdef" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
@@ -1074,31 +1075,31 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.XR.Interaction.Toolkit.csproj">
-      <Project>{BBFF6795-0B5C-2A10-0F33-A718C83D5AE4}</Project>
+      <Project>{3F29A1F4-7111-CF49-D2CF-21168A68C32E}</Project>
       <Name>Unity.XR.Interaction.Toolkit</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.SpatialTracking.csproj">
-      <Project>{26A3C3C3-16CC-A453-DBE2-C8A7BE6976A1}</Project>
+      <Project>{CA6E65AC-78DA-2A13-EF94-1BCFB8FDA30D}</Project>
       <Name>UnityEngine.SpatialTracking</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.InputSystem.csproj">
-      <Project>{3839749D-9A5E-100E-1EAB-40DABFCC54F9}</Project>
+      <Project>{5ADE18D4-893A-105B-9817-E58E355527A1}</Project>
       <Name>Unity.InputSystem</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.CoreUtils.csproj">
-      <Project>{F8F4FE93-93A2-9CDC-4397-3CE74C2A92AC}</Project>
+      <Project>{CEA968D7-CD4C-528E-C3CC-81FF6B12BFB8}</Project>
       <Name>Unity.XR.CoreUtils</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.CoreUtils.Editor.csproj">
-      <Project>{D8861364-619C-9778-6A86-3FAE06BA5647}</Project>
+      <Project>{19EE85E4-945E-5CFC-B609-4E4D41885B4C}</Project>
       <Name>Unity.XR.CoreUtils.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.TestRunner.csproj">
-      <Project>{6D74AF24-BB9E-8AA8-C983-484E5871309D}</Project>
+      <Project>{80F3B742-1E6D-9CFF-B045-500195971F64}</Project>
       <Name>UnityEditor.TestRunner</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
-      <Project>{AA88CDEA-49C7-FB84-B6E8-9251BE117823}</Project>
+      <Project>{6307B713-59F5-80BB-91FF-E9021959A421}</Project>
       <Name>UnityEngine.TestRunner</Name>
     </ProjectReference>
   </ItemGroup>

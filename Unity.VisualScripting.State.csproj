@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{3118842D-B500-8433-CD18-6F438012EB11}</ProjectGuid>
+    <ProjectGuid>{FDB41CCA-B245-ADF2-30CF-B485B7DCD5DC}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.VisualScripting.State</AssemblyName>
@@ -1003,11 +1003,11 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.VisualScripting.Core.csproj">
-      <Project>{B83D6DFD-E2E3-DDEF-E00F-2934C47F6106}</Project>
+      <Project>{11FC6D5E-604E-21B4-F811-2AD106297305}</Project>
       <Name>Unity.VisualScripting.Core</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.Flow.csproj">
-      <Project>{98D904C7-ED8C-A274-8356-8D66A757B96F}</Project>
+      <Project>{1758DE30-7E18-9E52-2D38-E7B89779772E}</Project>
       <Name>Unity.VisualScripting.Flow</Name>
     </ProjectReference>
   </ItemGroup>

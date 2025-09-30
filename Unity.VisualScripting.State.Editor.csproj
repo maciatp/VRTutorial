@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{C5C35BFD-193B-05F6-48D1-0EE36F97C1F7}</ProjectGuid>
+    <ProjectGuid>{64611CFB-0B94-A1B4-FDDC-FCF356E1CBA5}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.VisualScripting.State.Editor</AssemblyName>
@@ -1060,31 +1060,31 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.VisualScripting.Core.csproj">
-      <Project>{B83D6DFD-E2E3-DDEF-E00F-2934C47F6106}</Project>
+      <Project>{11FC6D5E-604E-21B4-F811-2AD106297305}</Project>
       <Name>Unity.VisualScripting.Core</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.Flow.csproj">
-      <Project>{98D904C7-ED8C-A274-8356-8D66A757B96F}</Project>
+      <Project>{1758DE30-7E18-9E52-2D38-E7B89779772E}</Project>
       <Name>Unity.VisualScripting.Flow</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.State.csproj">
-      <Project>{3118842D-B500-8433-CD18-6F438012EB11}</Project>
+      <Project>{FDB41CCA-B245-ADF2-30CF-B485B7DCD5DC}</Project>
       <Name>Unity.VisualScripting.State</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.Core.Editor.csproj">
-      <Project>{7BB2EB51-448B-DC21-19AA-0F15E0AA41DA}</Project>
+      <Project>{939E17BD-C27E-0F63-9D80-CA0108931F73}</Project>
       <Name>Unity.VisualScripting.Core.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.VisualScripting.Flow.Editor.csproj">
-      <Project>{D84129D7-704A-B91E-0A0F-192C6126540C}</Project>
+      <Project>{62494615-6048-022E-4C5B-4431BFCEADAE}</Project>
       <Name>Unity.VisualScripting.Flow.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEditor.TestRunner.csproj">
-      <Project>{6D74AF24-BB9E-8AA8-C983-484E5871309D}</Project>
+      <Project>{80F3B742-1E6D-9CFF-B045-500195971F64}</Project>
       <Name>UnityEditor.TestRunner</Name>
     </ProjectReference>
     <ProjectReference Include="UnityEngine.TestRunner.csproj">
-      <Project>{AA88CDEA-49C7-FB84-B6E8-9251BE117823}</Project>
+      <Project>{6307B713-59F5-80BB-91FF-E9021959A421}</Project>
       <Name>UnityEngine.TestRunner</Name>
     </ProjectReference>
   </ItemGroup>

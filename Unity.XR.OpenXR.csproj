@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{34BD22EE-08C5-E711-088F-CB7C8D351F29}</ProjectGuid>
+    <ProjectGuid>{91BCF800-E232-1020-14BD-0211DF534B03}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.XR.OpenXR</AssemblyName>
@@ -1023,15 +1023,15 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.XR.Management.csproj">
-      <Project>{C07B2C46-3B36-CD18-6985-6FBE55DC28E4}</Project>
+      <Project>{E3FE0002-64DE-8680-911C-032EBE5FE87E}</Project>
       <Name>Unity.XR.Management</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.Management.Editor.csproj">
-      <Project>{AEFE75BB-CA8D-321F-5D8A-6597FCA6F42E}</Project>
+      <Project>{E59642CD-58CD-132C-80DD-B56EB894B716}</Project>
       <Name>Unity.XR.Management.Editor</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.InputSystem.csproj">
-      <Project>{3839749D-9A5E-100E-1EAB-40DABFCC54F9}</Project>
+      <Project>{5ADE18D4-893A-105B-9817-E58E355527A1}</Project>
       <Name>Unity.InputSystem</Name>
     </ProjectReference>
   </ItemGroup>

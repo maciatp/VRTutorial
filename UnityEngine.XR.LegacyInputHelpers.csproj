@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{A90F1409-D2B5-7832-5F05-FAF07925842F}</ProjectGuid>
+    <ProjectGuid>{135FA8F0-2A60-34DC-C969-E2361E662C5D}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>UnityEngine.XR.LegacyInputHelpers</AssemblyName>
@@ -976,7 +976,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="UnityEngine.SpatialTracking.csproj">
-      <Project>{26A3C3C3-16CC-A453-DBE2-C8A7BE6976A1}</Project>
+      <Project>{CA6E65AC-78DA-2A13-EF94-1BCFB8FDA30D}</Project>
       <Name>UnityEngine.SpatialTracking</Name>
     </ProjectReference>
   </ItemGroup>

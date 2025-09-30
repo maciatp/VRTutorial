@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{E790F4C6-0D67-34E4-E370-0B66979DE609}</ProjectGuid>
+    <ProjectGuid>{AD18B697-E363-9886-F1E7-1F35DBD25E63}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Unity.XR.OpenXR.Features.OculusQuestSupport</AssemblyName>
@@ -973,11 +973,11 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Unity.XR.OpenXR.csproj">
-      <Project>{34BD22EE-08C5-E711-088F-CB7C8D351F29}</Project>
+      <Project>{91BCF800-E232-1020-14BD-0211DF534B03}</Project>
       <Name>Unity.XR.OpenXR</Name>
     </ProjectReference>
     <ProjectReference Include="Unity.XR.OpenXR.Features.MetaQuestSupport.csproj">
-      <Project>{9CE3DD3B-082A-C25E-236A-A5AB115D7A1B}</Project>
+      <Project>{674896FA-A322-EDB9-AFBE-85B90A156CF6}</Project>
       <Name>Unity.XR.OpenXR.Features.MetaQuestSupport</Name>
     </ProjectReference>
   </ItemGroup>
